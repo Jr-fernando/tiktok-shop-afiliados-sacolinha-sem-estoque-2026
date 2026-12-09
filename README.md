@@ -1,0 +1,14 @@
+# 🛍️ TikTok Shop & Sacolinha Sem Estoque (2026): Roteiro Hands-Only de 22s + Amostras Grátis
+
+Aprenda a estruturar vídeos curtos de 22 segundos mostrando apenas o produto nas mãos sobre a mesa (sem precisar aparecer), solicitar amostras grátis com alta taxa de aprovação e validar criativos em Matriz 1×5.
+
+## 🟢 Acesso Imediato (Passe Teste VIP 7 Dias por `R$ 5,90` no PIX)
+- 🛍️ **Bot #03 — Sacolinha TikTok Shop Sem Estoque (`@Rendatiktokshopbot`)**: [https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/sacolinha-tiktok-shop.html](https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/sacolinha-tiktok-shop.html) | [Abrir no Telegram](https://t.me/Rendatiktokshopbot?start=gh_shop)
+- 🎯 **Bot #01 — 120+ Ganchos Virais de 3,5s & Matriz 1×5 (`@Criativosviraisbot`)**: [https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/criativos-virais-hooks.html](https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/criativos-virais-hooks.html) | [Abrir no Telegram](https://t.me/Criativosviraisbot?start=gh_shop)
+- 🌑 **Bot #02 — Canais Dark TikTok 1min+ Alto RPM (`@Rendaextratiktokbot`)**: [https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/canais-dark-tiktok.html](https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/canais-dark-tiktok.html) | [Abrir no Telegram](https://t.me/Rendaextratiktokbot?start=gh_shop)
+- ⚡ **Bot #15 — Sniper Bugs de Preço & Cupons Ocultos (`@RadarOfertasCuponsBot`)**: [https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/sniper-bugs-preco-cupons.html](https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/sniper-bugs-preco-cupons.html) | [Abrir no Telegram](https://t.me/RadarOfertasCuponsBot?start=gh_shop)
+
+## 🛠️ Ferramentas Web 100% Gratuitas (Sem Cadastro)
+- 🎯 [Quiz Diagnóstico de 20 Segundos](https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-renda-ia.html)
+- ⚡ [Gerador de Ganchos Virais de 3s + Roteiro de 22s/65s](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-ganchos-virais.html)
+- 🎡 [Roleta Oficial de Bônus VIP](https://jr-fernando.github.io/viral-ai-tiktok-hub/roleta-vip.html)
