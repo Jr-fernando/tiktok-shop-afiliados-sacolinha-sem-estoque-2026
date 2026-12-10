@@ -12,3 +12,9 @@ Aprenda a estruturar vídeos curtos de 22 segundos mostrando apenas o produto na
 - 🎯 [Quiz Diagnóstico de 20 Segundos](https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-renda-ia.html)
 - ⚡ [Gerador de Ganchos Virais de 3s + Roteiro de 22s/65s](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-ganchos-virais.html)
 - 🎡 [Roleta Oficial de Bônus VIP](https://jr-fernando.github.io/viral-ai-tiktok-hub/roleta-vip.html)
+
+## 📚 Guias Rápidos 2026 (`FAQPage` — Teste VIP `R$ 5,90`)
+- 🛍️ [Como Vender no TikTok Shop Brasil Sem Estoque 22s + Amostras Grátis](https://jr-fernando.github.io/viral-ai-tiktok-hub/como-vender-tiktok-shop-sem-estoque-amostras-gratis.html)
+- 🎯 [120+ Ganchos Virais de 3,5s & Matriz 1×5 p/ Anúncios e Reels](https://jr-fernando.github.io/viral-ai-tiktok-hub/120-ganchos-virais-3-segundos-anuncios-reels-tiktok.html)
+- 🌑 [Como Monetizar Canal Dark TikTok 1 Minuto+ Sem Aparecer](https://jr-fernando.github.io/viral-ai-tiktok-hub/canais-dark-tiktok-1-minuto-alto-rpm-sem-aparecer.html)
+- ⚡ [Canal Fechado VIP de Bugs de Preço & Cupons Ocultos](https://jr-fernando.github.io/viral-ai-tiktok-hub/grupo-vip-bugs-de-preco-cupons-telegram.html)
