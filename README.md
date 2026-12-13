@@ -18,3 +18,10 @@ Aprenda a estruturar vídeos curtos de 22 segundos mostrando apenas o produto na
 - 🎯 [120+ Ganchos Virais de 3,5s & Matriz 1×5 p/ Anúncios e Reels](https://jr-fernando.github.io/viral-ai-tiktok-hub/120-ganchos-virais-3-segundos-anuncios-reels-tiktok.html)
 - 🌑 [Como Monetizar Canal Dark TikTok 1 Minuto+ Sem Aparecer](https://jr-fernando.github.io/viral-ai-tiktok-hub/canais-dark-tiktok-1-minuto-alto-rpm-sem-aparecer.html)
 - ⚡ [Canal Fechado VIP de Bugs de Preço & Cupons Ocultos](https://jr-fernando.github.io/viral-ai-tiktok-hub/grupo-vip-bugs-de-preco-cupons-telegram.html)
+
+---
+
+## 🚀 Novas Ferramentas Grátis & Destaques do Ecossistema (19 Bots • Zero Login)
+- 🍊 **[Gerador Grátis de Roteiro & Prompt 3D de Frutas Falantes / Historinhas Virais](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-historinhas-3d-frutas-ia.html)** • Bot: [@AnimaHistoriasTVBot](https://t.me/AnimaHistoriasTVBot?start=gh_cross) *(cenas ilustrativas; consulte opções no bot)*
+- 📡 **[Simulador B2B de Alcance, Break-Even & Copy 4 Linhas (Rede 143+ Comunidades Telegram)](https://jr-fernando.github.io/viral-ai-tiktok-hub/simulador-alcance-rede-divulgacao-telegram.html)** • Bots: [@MegaRedeAnunciosBot](https://t.me/MegaRedeAnunciosBot?start=gh_cross) • [@DivulgaTurboBRBot](https://t.me/DivulgaTurboBRBot?start=gh_cross) • [@PromoBlastAdsBot](https://t.me/PromoBlastAdsBot?start=gh_cross)
+- 🤖 **[Catálogo Completo Filtrável dos 19 Bots Automatizados 24h](https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/)**
